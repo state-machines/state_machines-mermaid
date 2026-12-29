@@ -7,7 +7,7 @@ gemspec
 
 platforms :mri do
   gem 'debug'
-  gem 'padded_cell', '~> 0.2'
+  gem 'padded_cell', '~> 0.6'
 end
 
 gem 'diagram', '>= 0.4'

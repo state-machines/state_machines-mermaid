@@ -33,18 +33,18 @@ GEM
     mermaid (0.1.0)
       diagram (>= 0.4)
       zeitwerk
-    minitest (6.0.6)
+    minitest (6.1.0)
       drb (~> 2.0)
-      prism (~> 1.5)
+      prism (>= 1.5, < 3)
     minitest-reporters (1.7.1)
       ansi
       builder
       minitest (>= 5.0)
       ruby-progressbar
-    padded_cell (0.2.0-arm64-darwin)
-      minitest (~> 6.0)
-    padded_cell (0.2.0-x86_64-linux-gnu)
-      minitest (~> 6.0)
+    padded_cell (0.6.0-arm64-darwin)
+      minitest (~> 6.1)
+    padded_cell (0.6.0-x86_64-linux-gnu)
+      minitest (~> 6.1)
     parallel (2.3.0)
     parser (3.3.13.0)
       ast (~> 2.4.1)
@@ -114,7 +114,7 @@ DEPENDENCIES
   mermaid (>= 0.1)
   minitest (~> 6.0)
   minitest-reporters
-  padded_cell (~> 0.2)
+  padded_cell (~> 0.6)
   rake
   rubocop (~> 1.59)
   rubocop-minitest (~> 0.34)
